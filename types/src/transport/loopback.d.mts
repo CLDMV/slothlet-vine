@@ -1,7 +1,7 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /src/transport/loopback.mjs
+ *	@Filename: types/src/transport/loopback.d.mts
  *	@Date: 2026-08-23T21:30:12-07:00 (1787545812)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
@@ -12,6 +12,7 @@
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
  */
+
 /**
  * Create a connected pair of loopback Channels. This is the primary surface: a loopback endpoint is
  * meaningless without its peer, so the pair — not a single channel — is the unit.

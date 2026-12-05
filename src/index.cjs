@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /src/index.cjs
+ *	@Filename: src/index.cjs
  *	@Date: 2026-11-01T12:07:06-08:00 (1793563626)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:35:21-08:00 (1793579721)
+ *	@Last modified time: 2026-12-04T20:34:08-08:00 (1796445248)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
