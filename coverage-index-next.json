@@ -1,0 +1,2270 @@
+{
+	"version": 1,
+	"commit": "4868e495975c4198b4d6e104bc45f07ccecdf5a6",
+	"files": {
+		"src/grow.mjs": {
+			"grow": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/e2e-loopback.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/grow-serve-units.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"finish": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"releaseChannelHandlers": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/e2e-loopback.test.vitest.mjs"
+			],
+			"requestedContext": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"makeStub": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"vineStub": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_18)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_19)": [
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"with": [
+				"tests/e2e-loopback-context.test.vitest.mjs"
+			],
+			"(anonymous_21)": [
+				"tests/e2e-loopback-context.test.vitest.mjs"
+			],
+			"close": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"ownedPaths": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_24)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_25)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_26)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"validContext": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs"
+			],
+			"bindDefaultContext": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_29)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_30)": [
+				"tests/e2e-loopback-context.test.vitest.mjs"
+			],
+			"(anonymous_31)": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs"
+			],
+			"handshakeBudget": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"resolves": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/index.mjs": {},
+		"src/lib/errors.mjs": {
+			"constructor": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/errors.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"constructor_2": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/errors.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"toWire": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/errors.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"fromWire": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/errors.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"readString": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/errors.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"safeString": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/errors.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/lib/events.mjs": {
+			"createEventForwarder": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"trySend": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"accept": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"admit": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"forward": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"levelOf": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"levelAs": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"drop": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"sendAck": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"subscribe": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/events-units.test.vitest.mjs"
+			],
+			"(anonymous_17)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs"
+			],
+			"deliver": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"handleFrame": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"teardown": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/lib/frame.mjs": {
+			"isSafeSegment": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"isSafePath": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"safeKeyLabel": [
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs"
+			],
+			"findFunctionArg": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"walk": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"surfaceFrame": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"callFrame": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"isPlainObject": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"findContextFault": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"resultFrame": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"errorFrame": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"subFrame": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"subAckFrame": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"eventFrame": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"unsubFrame": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"parseFrame": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/frame.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/lib/inbox.mjs": {
+			"createInbox": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/inbox.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/websocket-connect-ws-import.test.vitest.mjs"
+			],
+			"invoke": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/inbox.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"replay": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/inbox.test.vitest.mjs"
+			],
+			"deliver": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/inbox.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"setHandler": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/inbox.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"close": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/inbox.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			]
+		},
+		"src/lib/link.mjs": {
+			"makeNonce": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"constructor": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"size": [
+				"tests/link.test.vitest.mjs"
+			],
+			"nextCallId": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"open": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/link.test.vitest.mjs"
+			],
+			"has": [
+				"tests/link.test.vitest.mjs"
+			],
+			"resolve": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"reject": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"settleAll": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"_take": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/events-units.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"assertChannel": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"assertApi": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"onCloseSafe": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/link.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/lib/principal.mjs": {
+			"normalizePrincipal": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"bindPrincipal": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"resolve": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"assertPrincipalSupport": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"assertScopeSupport": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"probe": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"gate": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"narrowest": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"isNarrowingHint": [
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/serve.mjs": {
+			"serve": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_1)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"answer": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"execute": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs"
+			],
+			"answerAs": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"answerScoped": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"scoped": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"accept": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"denied": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"send": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"close": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_18)": [
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs"
+			],
+			"collectLeaves": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_20)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"(anonymous_21)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"copyArgs": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs"
+			],
+			"invoke": [
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/grow-serve-units.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-around-units.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/testing/conformance.mjs": {
+			"channelConformance": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"pair": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"cleanup": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_8)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_10)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_13)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_14)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_15)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_16)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_17)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_18)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_19)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_20)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_21)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_22)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_23)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_24)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_25)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_26)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_27)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_28)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_29)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_30)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_31)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"collect": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_33)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"take": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_35)": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"waitFor": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_37)": [
+				"tests/conformance-harness.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"settle": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_39)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/conformance-minimal.test.vitest.mjs",
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			]
+		},
+		"src/transport/loopback.mjs": {
+			"createPair": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"createChannel": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs"
+			],
+			"makeEndpoint": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"send": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/cjs-entries.test.vitest.mjs",
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"onMessage": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"(anonymous_6)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"onClose": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"close": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs"
+			],
+			"(anonymous_9)": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs"
+			],
+			"_deliver": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			],
+			"_invoke": [
+				"tests/conformance-loopback.test.vitest.mjs",
+				"tests/e2e-loopback-around.test.vitest.mjs",
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-events-bidirectional.test.vitest.mjs",
+				"tests/e2e-loopback-events.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-loopback.test.vitest.mjs",
+				"tests/grow-reload-survival.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/serve-principal-units.test.vitest.mjs"
+			]
+		},
+		"src/transport/post-message.mjs": {
+			"createChannel": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onMessageEvent": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"makeDeathListener": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onDeathEvent": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs"
+			],
+			"send": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onMessage": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onClose": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"close": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"isCloneRefusal": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"mergeDeathEvents": [
+				"tests/e2e-post-message.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			]
+		},
+		"src/transport/process.mjs": {
+			"createChannel": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"createParentChannel": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"makeEndpoint": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"fireClose": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onMessageListener": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onExit": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onDisconnect": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onError": [
+				"tests/e2e-process.test.vitest.mjs"
+			],
+			"off": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"detach": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"send": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"(anonymous_11)": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onMessage": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onClose": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"close": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"isDeadChannelError": [
+				"tests/e2e-process.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			]
+		},
+		"src/transport/websocket.mjs": {
+			"createChannel": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs",
+				"tests/websocket-connect-ws-import.test.vitest.mjs"
+			],
+			"flushPending": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"notifyClose": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"onSocketMessage": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onSocketClose": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onSocketError": [
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"send": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"onMessage": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onClose": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs",
+				"tests/regressions.test.vitest.mjs"
+			],
+			"close": [
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs"
+			],
+			"connect": [
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/websocket-connect-ws-import.test.vitest.mjs"
+			],
+			"toText": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"(anonymous_12)": [
+				"tests/e2e-websocket.test.vitest.mjs"
+			],
+			"reasonText": [
+				"tests/e2e-loopback-context.test.vitest.mjs",
+				"tests/e2e-loopback-principal.test.vitest.mjs",
+				"tests/e2e-websocket.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			]
+		},
+		"src/transport/worker-threads.mjs": {
+			"createChannel": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs"
+			],
+			"createParentChannel": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"makeChannel": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"(anonymous_4)": [
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"(anonymous_5)": [
+				"tests/e2e-worker-threads.test.vitest.mjs"
+			],
+			"send": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onMessage": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"onClose": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"close": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/early-frames.test.vitest.mjs",
+				"tests/package-surface.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			],
+			"isCloneRefusal": [
+				"tests/e2e-worker-threads.test.vitest.mjs",
+				"tests/regression-send-failure.test.vitest.mjs"
+			]
+		}
+	}
+}
