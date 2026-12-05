@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"commit": "4868e495975c4198b4d6e104bc45f07ccecdf5a6",
+	"commit": "a786c560ccfa0e0c2fab2158498acddcd9675879",
 	"files": {
 		"src/grow.mjs": {
 			"grow": [
@@ -157,7 +157,6 @@
 			"(anonymous_13)": [
 				"tests/e2e-loopback.test.vitest.mjs",
 				"tests/e2e-post-message.test.vitest.mjs",
-				"tests/e2e-process.test.vitest.mjs",
 				"tests/e2e-websocket.test.vitest.mjs",
 				"tests/e2e-worker-threads.test.vitest.mjs",
 				"tests/grow-serve-units.test.vitest.mjs",
