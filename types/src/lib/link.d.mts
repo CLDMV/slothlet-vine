@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/slothlet-vine
+ *	@Filename: types/src/lib/link.d.mts
+ *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-04T20:34:08-08:00 (1796445248)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * A per-link nonce. `crypto.randomUUID()` where available (node ≥ 19, every modern browser); the
  * fallback still mixes a PROCESS-LOCAL counter with the clock, so two links created in the same
  * process cannot collide even if the random component did.
