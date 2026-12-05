@@ -1,24 +1,24 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/serve-principal-units.test.vitest.mjs
+ *	@Filename: tests/serve-principal-units.test.vitest.mjs
  *	@Date: 2026-09-28T12:47:12-07:00 (1790624832)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:23-07:00 (1790968823)
+ *	@Last modified time: 2026-12-04T20:34:11-08:00 (1796445251)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
  */
 
 import { describe, it, expect } from "vitest";
-import { grow } from "../src/grow.mjs";
-import { serve } from "../src/serve.mjs";
-import { CODES } from "../src/lib/errors.mjs";
+import { grow } from "@cldmv/slothlet-vine";
+import { serve } from "@cldmv/slothlet-vine";
+import { CODES } from "@cldmv/slothlet-vine";
 import { bindPrincipal, gate, isNarrowingHint, narrowest, normalizePrincipal } from "../src/lib/principal.mjs";
-import { createPair } from "../src/transport/loopback.mjs";
+import { createPair } from "@cldmv/slothlet-vine/transport/loopback";
 
 /**
  * A Channel that records every outbound frame and lets a test push frames at the registered handler.

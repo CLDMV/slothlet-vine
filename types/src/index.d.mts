@@ -1,3 +1,18 @@
+/**
+ *
+ *	@Project: @cldmv/slothlet-vine
+ *	@Filename: types/src/index.d.mts
+ *	@Date: 2026-08-23T21:30:12-07:00 (1787545812)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-04T20:34:08-08:00 (1796445248)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
 export { serve } from "./serve.mjs";
 /**
  * The transport seam every vine rides on. Implement this (plus a capability declaration) to plug in
