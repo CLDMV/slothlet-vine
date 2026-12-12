@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/package-surface.test.vitest.mjs
+ *	@Filename: tests/package-surface.test.vitest.mjs
  *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:35:25-08:00 (1793579725)
+ *	@Last modified time: 2026-12-04T20:34:11-08:00 (1796445251)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -17,7 +17,7 @@ import { describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
-import { grow, serve, CODES, VineError, VineRemoteError, DEFAULT_BUDGET_MS } from "../src/index.mjs";
+import { grow, serve, CODES, VineError, VineRemoteError, DEFAULT_BUDGET_MS } from "@cldmv/slothlet-vine";
 
 /** Transports still awaiting their own implementation pass. @type {string[]} */
 const SCAFFOLD_TRANSPORTS = [];

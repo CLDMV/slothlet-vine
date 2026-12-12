@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/slothlet-vine
+ *	@Filename: types/src/lib/events.d.mts
+ *	@Date: 2026-09-20T23:09:59-07:00 (1789970999)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-04T20:34:08-08:00 (1796445248)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Build the event-forwarding half of one vine end.
  * @param {object} params
  * @param {import("../index.mjs").SlothletApi} params.api - The local slothlet instance.

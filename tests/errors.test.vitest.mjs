@@ -1,20 +1,20 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/errors.test.vitest.mjs
+ *	@Filename: tests/errors.test.vitest.mjs
  *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:17-07:00 (1790968817)
+ *	@Last modified time: 2026-12-04T20:34:10-08:00 (1796445250)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
  */
 
 import { describe, it, expect } from "vitest";
-import { CODES, VineError, VineRemoteError, fromWire, toWire } from "../src/lib/errors.mjs";
+import { CODES, VineError, VineRemoteError, fromWire, toWire } from "@cldmv/slothlet-vine";
 
 describe("CODES", () => {
 	it("carries every code the design names, frozen", () => {
