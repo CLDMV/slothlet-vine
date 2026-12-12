@@ -18,7 +18,7 @@ That gating follows slothlet's own rule about **who is calling**: a call made by
 
 ### Latest: v1.5.1 (December 2026)
 
-- **Tooling release, no runtime change** — the dev toolchain moves to `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.0.2, `@cldmv/configs` 1.7.0 and vitest 5.1, with restamped file headers (comment-only). `npm run test:dist` now runs the whole suite against the built `dist/`, and the harness gains `--isolate` for PID-namespace isolation ([#117](https://github.com/CLDMV/slothlet-vine/pull/117), [#126](https://github.com/CLDMV/slothlet-vine/pull/126), [#133](https://github.com/CLDMV/slothlet-vine/pull/133)).
+- **Tooling release, no runtime change** — the dev toolchain moves to `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.1.0, `@cldmv/configs` 1.7.0 and vitest 5.1, with restamped file headers (comment-only). `npm run test:dist` now runs the whole suite against the built `dist/`, and the harness gains `--isolate` for PID-namespace isolation ([#117](https://github.com/CLDMV/slothlet-vine/pull/117), [#126](https://github.com/CLDMV/slothlet-vine/pull/126), [#133](https://github.com/CLDMV/slothlet-vine/pull/133)).
 - **CI** — `ci.yml` follows the current v4 template, superseded runs on `next` and `hotfixes` are cancelled, and the `sync-release-notes` workflow is added ([#124](https://github.com/CLDMV/slothlet-vine/pull/124), [#128](https://github.com/CLDMV/slothlet-vine/pull/128), [#131](https://github.com/CLDMV/slothlet-vine/pull/131), [#135](https://github.com/CLDMV/slothlet-vine/pull/135), [#136](https://github.com/CLDMV/slothlet-vine/pull/136)).
 - [View full v1.5.1 Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.5.1.md)
 
