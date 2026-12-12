@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/grow-reload-survival.test.vitest.mjs
+ *	@Filename: tests/grow-reload-survival.test.vitest.mjs
  *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:21-07:00 (1790968821)
+ *	@Last modified time: 2026-12-04T20:34:11-08:00 (1796445251)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -18,8 +18,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import slothlet from "@cldmv/slothlet";
 
-import { grow, serve } from "../src/index.mjs";
-import { createPair } from "../src/transport/loopback.mjs";
+import { grow, serve } from "@cldmv/slothlet-vine";
+import { createPair } from "@cldmv/slothlet-vine/transport/loopback";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const GROW_DIR = path.join(here, "fixtures", "grow-api");

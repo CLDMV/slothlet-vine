@@ -1,20 +1,20 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/conformance-harness.test.vitest.mjs
+ *	@Filename: tests/conformance-harness.test.vitest.mjs
  *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:15-07:00 (1790968815)
+ *	@Last modified time: 2026-12-04T20:34:09-08:00 (1796445249)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
  */
 
 import { describe, it, expect } from "vitest";
-import { channelConformance } from "../src/testing/conformance.mjs";
+import { channelConformance } from "@cldmv/slothlet-vine/testing";
 
 describe("conformance harness — waitFor() timeout", () => {
 	it("rejects with a named timeout instead of hanging when the transport never delivers", async () => {

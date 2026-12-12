@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/e2e-loopback-principal.test.vitest.mjs
+ *	@Filename: tests/e2e-loopback-principal.test.vitest.mjs
  *	@Date: 2026-09-28T12:47:12-07:00 (1790624832)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:16-07:00 (1790968816)
+ *	@Last modified time: 2026-12-04T20:34:10-08:00 (1796445250)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -20,10 +20,10 @@ import { fileURLToPath } from "node:url";
 import { WebSocketServer, WebSocket } from "ws";
 import slothlet from "@cldmv/slothlet";
 
-import { grow, serve } from "../src/index.mjs";
-import { CODES, VineRemoteError } from "../src/lib/errors.mjs";
-import { createPair } from "../src/transport/loopback.mjs";
-import { createChannel as createWsChannel } from "../src/transport/websocket.mjs";
+import { grow, serve } from "@cldmv/slothlet-vine";
+import { CODES, VineRemoteError } from "@cldmv/slothlet-vine";
+import { createPair } from "@cldmv/slothlet-vine/transport/loopback";
+import { createChannel as createWsChannel } from "@cldmv/slothlet-vine/transport/websocket";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const PRINCIPAL_DIR = path.join(here, "fixtures", "principal-api");

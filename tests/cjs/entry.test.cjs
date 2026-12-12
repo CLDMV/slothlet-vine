@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/cjs/entry.test.cjs
+ *	@Filename: tests/cjs/entry.test.cjs
  *	@Date: 2026-11-01T12:08:22-08:00 (1793563702)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T12:10:00-08:00 (1793563800)
+ *	@Last modified time: 2026-12-04T20:34:09-08:00 (1796445249)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -15,7 +15,7 @@
 
 "use strict";
 
-// Checks the build itself (run by `npm run test:dist` after `npm run build`): every published
+// Checks the build itself (run by `npm run test:cjs` after `npm run build`): every published
 // CommonJS entry in dist/ is a thin wrapper that re-exports its sibling ESM bundle.
 
 const { test } = require("node:test");

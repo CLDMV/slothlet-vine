@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/e2e-worker-threads.test.vitest.mjs
+ *	@Filename: tests/e2e-worker-threads.test.vitest.mjs
  *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:17-07:00 (1790968817)
+ *	@Last modified time: 2026-12-04T20:34:10-08:00 (1796445250)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -20,10 +20,10 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import slothlet from "@cldmv/slothlet";
 
-import { grow } from "../src/index.mjs";
-import { CODES, VineError, VineRemoteError } from "../src/lib/errors.mjs";
-import { createChannel, createParentChannel } from "../src/transport/worker-threads.mjs";
-import { channelConformance } from "../src/testing/conformance.mjs";
+import { grow } from "@cldmv/slothlet-vine";
+import { CODES, VineError, VineRemoteError } from "@cldmv/slothlet-vine";
+import { createChannel, createParentChannel } from "@cldmv/slothlet-vine/transport/worker-threads";
+import { channelConformance } from "@cldmv/slothlet-vine/testing";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const GROW_DIR = path.join(here, "fixtures", "grow-api");

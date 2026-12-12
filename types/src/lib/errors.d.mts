@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/slothlet-vine
+ *	@Filename: types/src/lib/errors.d.mts
+ *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-04T20:34:08-08:00 (1796445248)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Project any thrown value onto the wire error shape (`schemas/frame.schema.json` → error.error).
  * Total: a thrown string, `null`, or an exotic object all produce a valid shape rather than throwing
  * inside the error path. The stack crosses on purpose — a forwarded failure is otherwise unreadable

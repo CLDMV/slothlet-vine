@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/slothlet-vine
+ *	@Filename: types/src/lib/principal.d.mts
+ *	@Date: 2026-09-28T12:47:12-07:00 (1790624832)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-04T20:34:08-08:00 (1796445248)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * @typedef {object} Principal
  * @property {string} path - Dotted caller identity (e.g. `remote.renderer`); validated with {@link isSafePath}.
  * @property {object} [context] - Plain data merged into the per-call context scope (write-protected there).

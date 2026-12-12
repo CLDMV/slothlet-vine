@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/e2e-process.test.vitest.mjs
+ *	@Filename: tests/e2e-process.test.vitest.mjs
  *	@Date: 2026-08-27T08:03:34-07:00 (1787843014)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:16-07:00 (1790968816)
+ *	@Last modified time: 2026-12-04T20:34:10-08:00 (1796445250)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -20,10 +20,10 @@ import { fork } from "node:child_process";
 import { EventEmitter } from "node:events";
 import slothlet from "@cldmv/slothlet";
 
-import { grow } from "../src/index.mjs";
-import { CODES, VineError, VineRemoteError } from "../src/lib/errors.mjs";
-import { channelConformance } from "../src/testing/conformance.mjs";
-import { createChannel, createParentChannel } from "../src/transport/process.mjs";
+import { grow } from "@cldmv/slothlet-vine";
+import { CODES, VineError, VineRemoteError } from "@cldmv/slothlet-vine";
+import { channelConformance } from "@cldmv/slothlet-vine/testing";
+import { createChannel, createParentChannel } from "@cldmv/slothlet-vine/transport/process";
 
 // The SERVE side boots inside the forked child (see fixtures/proc-serve-child.mjs); the grow side —
 // and therefore the only slothlet instance this process builds — is the grow-api fixture.

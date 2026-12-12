@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/slothlet-vine
- *	@Filename: /tests/e2e-loopback-around.test.vitest.mjs
+ *	@Filename: tests/e2e-loopback-around.test.vitest.mjs
  *	@Date: 2026-09-28T12:57:24-07:00 (1790625444)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:15-07:00 (1790968815)
+ *	@Last modified time: 2026-12-04T20:34:09-08:00 (1796445249)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -18,9 +18,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import slothlet from "@cldmv/slothlet";
 
-import { grow, serve } from "../src/index.mjs";
-import { CODES, VineRemoteError } from "../src/lib/errors.mjs";
-import { createPair } from "../src/transport/loopback.mjs";
+import { grow, serve } from "@cldmv/slothlet-vine";
+import { CODES, VineRemoteError } from "@cldmv/slothlet-vine";
+import { createPair } from "@cldmv/slothlet-vine/transport/loopback";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const PRINCIPAL_DIR = path.join(here, "fixtures", "principal-api");
