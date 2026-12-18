@@ -16,18 +16,17 @@ That gating follows slothlet's own rule about **who is calling**: a call made by
 
 ## ✨ What's New
 
-### Latest: v1.5.1 (December 2026)
+### Latest: v1.5.2 (December 2026)
 
-- **Tooling release, no runtime change** — the dev toolchain moves to `@cldmv/fix-headers` 2.6.4, `@cldmv/vitest-runner` 2.1.0, `@cldmv/configs` 1.7.0 and vitest 5.1, with restamped file headers (comment-only). `npm run test:dist` now runs the whole suite against the built `dist/`, and the harness gains `--isolate` for PID-namespace isolation ([#117](https://github.com/CLDMV/slothlet-vine/pull/117), [#126](https://github.com/CLDMV/slothlet-vine/pull/126), [#133](https://github.com/CLDMV/slothlet-vine/pull/133)).
-- **CI** — `ci.yml` follows the current v4 template, superseded runs on `next` and `hotfixes` are cancelled, and the `sync-release-notes` workflow is added ([#124](https://github.com/CLDMV/slothlet-vine/pull/124), [#128](https://github.com/CLDMV/slothlet-vine/pull/128), [#131](https://github.com/CLDMV/slothlet-vine/pull/131), [#135](https://github.com/CLDMV/slothlet-vine/pull/135), [#136](https://github.com/CLDMV/slothlet-vine/pull/136)).
-- [View full v1.5.1 Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.5.1.md)
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#144](https://github.com/CLDMV/slothlet-vine/pull/144), [#146](https://github.com/CLDMV/slothlet-vine/pull/146)). Dev dependency only; no runtime code changed.
+- [View full v1.5.2 Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.5.2.md)
 
 ### Recent Releases
 
+- **v1.5.1** (December 2026) — dev toolchain bump and CI updates; no runtime change ([Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.5.1.md))
 - **v1.5.0** (November 2026) — TypeScript declarations in `types/` with a `types` condition on every export, a strict type-check as `types:check`, and 100% enforced test coverage; the vine runtime is unchanged ([#114](https://github.com/CLDMV/slothlet-vine/pull/114), [#115](https://github.com/CLDMV/slothlet-vine/pull/115)) ([Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.5.0.md))
 - **v1.4.1** (November 2026) — `engines.node` is `>=22.15.0`, the `@cldmv/slothlet` peer's floor; the 22.22.0 toolchain floor moves to `devEngines` ([#107](https://github.com/CLDMV/slothlet-vine/pull/107)) ([Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.4.1.md))
 - **v1.4.0** (November 2026) — CommonJS entries for every subpath and a real tsup build into `dist/`, plus a `slothlet-vine-dev` condition for checkouts; declared Node.js `>=22.22.0` (#101) ([Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.4.0.md))
-- **v1.3.0** (October 2026) — per-call requested context: `link.with(context, fn)` / `grow({ context })` on the caller, a `serve({ context })` host check on the server, and the new `VINE_CONTEXT` code; opt-in and wire compatible (#80) ([Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.3.0.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/slothlet-vine/tree/master/docs/changelog/) folder.**
 
