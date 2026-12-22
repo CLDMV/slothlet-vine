@@ -18,7 +18,7 @@ That gating follows slothlet's own rule about **who is calling**: a call made by
 
 ### Latest: v1.5.2 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.4, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#144](https://github.com/CLDMV/slothlet-vine/pull/144), [#146](https://github.com/CLDMV/slothlet-vine/pull/146), [#149](https://github.com/CLDMV/slothlet-vine/pull/149), [#152](https://github.com/CLDMV/slothlet-vine/pull/152), [#154](https://github.com/CLDMV/slothlet-vine/pull/154)). `@cldmv/fix-headers` 2.9.0 and `@cldmv/configs` 1.8.1 come along too. Dev dependencies only; no runtime code changed.
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.4, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#144](https://github.com/CLDMV/slothlet-vine/pull/144), [#146](https://github.com/CLDMV/slothlet-vine/pull/146), [#148](https://github.com/CLDMV/slothlet-vine/pull/148), [#149](https://github.com/CLDMV/slothlet-vine/pull/149), [#151](https://github.com/CLDMV/slothlet-vine/pull/151), [#152](https://github.com/CLDMV/slothlet-vine/pull/152), [#154](https://github.com/CLDMV/slothlet-vine/pull/154)). `@cldmv/fix-headers` 2.9.0 and `@cldmv/configs` 1.8.1 come along too. Dev dependencies only; no runtime code changed.
 - [View full v1.5.2 Changelog](https://github.com/CLDMV/slothlet-vine/blob/master/docs/changelog/v1/v1.5.2.md)
 
 ### Recent Releases
