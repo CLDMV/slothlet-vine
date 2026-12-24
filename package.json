@@ -1,6 +1,6 @@
 {
 	"name": "@cldmv/slothlet-vine",
-	"version": "1.5.1",
+	"version": "1.5.2",
 	"description": "Vines between slothlet api trees — location-transparent forwarding leaves over pluggable transports (Web Worker postMessage, worker_threads, process IPC, WebSocket), permission-gated by slothlet itself.",
 	"type": "module",
 	"license": "Apache-2.0",
@@ -169,13 +169,13 @@
 		"minimatch": "^11.0.3"
 	},
 	"devDependencies": {
-		"@cldmv/configs": "^1.7.1",
+		"@cldmv/configs": "^1.8.1",
 		"@cldmv/eslint-plugin-jsonv": "^1.0.17",
-		"@cldmv/fix-headers": "^2.6.4",
+		"@cldmv/fix-headers": "^2.9.0",
 		"@cldmv/jsonv": "^1.1.5",
 		"@cldmv/prettier-plugin-jsonv": "^1.1.4",
 		"@cldmv/slothlet": "^3.23.0",
-		"@cldmv/vitest-runner": "^2.1.0",
+		"@cldmv/vitest-runner": "^2.2.4",
 		"@eslint/css": "^2.0.1",
 		"@eslint/js": "^10.0.1",
 		"@eslint/json": "^2.1.1",
